@@ -20,3 +20,6 @@
 .prose .rdv a:hover{background:#FFC673}
 .prose blockquote{margin:0;padding:22px 26px;border-radius:16px;background:#F5F7FF;border-left:4px solid #1F4FFF;display:flex;flex-direction:column;gap:10px;font-size:17px;line-height:1.65}
 .prose blockquote p{margin:0}
+.prose ul.contains-task-list{padding-left:0;list-style:none}
+.prose li.task-list-item{list-style:none;display:flex;gap:12px;align-items:flex-start}
+.prose li.task-list-item input{flex:none;width:18px;height:18px;margin:6px 0 0;accent-color:#1F4FFF}

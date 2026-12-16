@@ -69,7 +69,7 @@ Train en retard, vol décalé, voyageur perdu dans la résidence : l'arrivée es
 
 ### 6. Visez une propreté irréprochable
 
-Les voyageurs notent la propreté à part, et c'est souvent elle qui fait passer une note de 5 à 4. Une liste de ménage fixe, du linge impeccable, une salle de bains sans un cheveu : c'est la base, à chaque séjour, même quand les réservations s'enchaînent.
+Les voyageurs notent la propreté à part, et c'est souvent elle qui fait passer une note de 5 à 4. Une liste de ménage fixe ([notre check-list ménage Airbnb](/articles/menage-airbnb-lyon-check-list/)), du linge impeccable, une salle de bains sans un cheveu : c'est la base, à chaque séjour, même quand les réservations s'enchaînent.
 
 <div class="rdv"><div class="rdv-text"><p class="rdv-title">Envie d'être accompagné ?</p><p class="rdv-sub">Nous accompagnons les propriétaires de Villeurbanne et de Lyon pour l'annonce, les prix, les clés, le ménage et les imprévus.</p></div><a href="https://wa.me/33638881074" data-track="Clic WhatsApp" target="_blank" rel="noopener">Écrivez-nous sur WhatsApp</a></div>
 
