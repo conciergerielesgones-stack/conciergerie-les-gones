@@ -5,6 +5,9 @@ description: "Les critères officiels d'Airbnb et nos 10 astuces de terrain pour
 category: Avis
 readingTime: 7 min
 date: 2026-11-27
+image: /images/superhote-airbnb-lyon-villeurbanne.jpg
+imageSmall: true
+imageAlt: "Badge Superhôte Airbnb et note 5 étoiles : critères et astuces pour devenir Superhôte à Lyon et Villeurbanne"
 summary:
   - "Airbnb donne automatiquement le badge Superhôte, tous les trois mois, aux hôtes qui remplissent quatre critères sur l'année écoulée : une note de 4,8 ou plus, un taux de réponse de 90 %, moins de 1 % d'annulations et au moins 10 séjours (ou 3 séjours qui font 100 nuits au total)."
   - "Les Superhôtes sont plus visibles sur Airbnb, ont une assistance prioritaire et des récompenses exclusives."

@@ -5,6 +5,8 @@ description: "Notre check-list de ménage Airbnb à Lyon et Villeurbanne, pièce
 category: Voyageurs
 readingTime: 7 min
 date: 2026-12-16
+image: /images/menage-airbnb-lyon-location-saisonniere.jpg
+imageAlt: "Appartement de location saisonnière propre et prêt à accueillir les voyageurs : check-list du ménage Airbnb entre deux locations à Lyon et Villeurbanne"
 summary:
   - "Le ménage est l'un des critères qui font (ou défont) un avis 5★, sur Airbnb comme sur Booking."
   - "Voici notre check-list pièce par pièce, celle que nous suivons entre deux voyageurs à Lyon et Villeurbanne, à imprimer ou à copier."
